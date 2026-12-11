@@ -12,6 +12,7 @@ terraform {
     storage_account_name = "sttfstateaditi001"
     container_name       = "tfstate"
     key                  = "app-foundation/dev.terraform.tfstate"
+    use_oidc             = true
   }
 }
 
